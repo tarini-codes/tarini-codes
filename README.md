@@ -5,12 +5,14 @@ Backend Developer (Java, Spring Boot) | BCA 2026 | **Open to fresher backend rol
 I build secure REST APIs and care about clean code, authentication and security.
 Currently polishing my projects and preparing for product-based company roles.
 
-## Tech Stack
+### Tech Stack
 
-**Languages:** Java, Python, SQL
-**Backend:** Spring Boot, Spring Security, JPA/Hibernate, REST APIs
-**Database:** PostgreSQL
-**Tools:** Docker, Git, Swagger/OpenAPI, Postman, Render
+| | |
+|---|---|
+| **Languages** | Java, Python, SQL |
+| **Backend** | Spring Boot, Spring Security, JPA/Hibernate, REST APIs |
+| **Database** | PostgreSQL |
+| **Tools** | Docker, Git, Swagger/OpenAPI, Postman, Render |
 
 ## Featured Projects
 
