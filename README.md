@@ -3,7 +3,7 @@
 Backend Developer (Java, Spring Boot) | BCA 2026 | **Open to fresher backend roles**
 
 I build secure REST APIs and care about clean code, authentication and security.
-Currently polishing my projects and preparing for product-based company roles.
+Java Full Stack Intern at Tekloomy. Open to Java Backend Developer and Software Engineer Trainee roles. Currently strengthening Data Structures and Algorithms.
 
 ### Tech Stack
 
@@ -13,6 +13,7 @@ Currently polishing my projects and preparing for product-based company roles.
 | **Backend** | Spring Boot, Spring Security, JPA/Hibernate, REST APIs |
 | **Database** | PostgreSQL |
 | **Tools** | Docker, Git, Swagger/OpenAPI, Postman, Render |
+| **Testing & CI** | JUnit 5, Mockito, GitHub Actions |
 
 ## Featured Projects
 
